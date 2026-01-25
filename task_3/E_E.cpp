@@ -17,7 +17,7 @@ int32_t main(){
     cin >> b;
     int res = 0;
     for (int i = 0; i < n;i++){
-        int l = 0, r = m - 1,answer=-1;
+        int l = 0, r = m - 1, answer = -1;
         while(l<=r){
             int mid = l + (r - l) / 2;
             if(b[mid]>=a[i]){
