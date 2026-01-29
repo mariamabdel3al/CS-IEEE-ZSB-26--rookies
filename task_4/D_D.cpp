@@ -19,7 +19,7 @@ int32_t main(){
         int i = -1, j = n;
         int alice = 0, bob = 0;
         int result = 0;
-        while(i<j ){
+        while(i<j){
             if(alice<bob){
                 i++;
                 alice += v[i];
